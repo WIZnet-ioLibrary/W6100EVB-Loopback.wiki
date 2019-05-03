@@ -19,7 +19,7 @@ best fits for low-end Non-OS devices connecting to Ethernet for the Internet of 
   - connecting Micro usb.
   - connecting Ethernet cable. <br>
 <p align="center">
-  <img width="60%" src="https://wizwiki.net/wiki/lib/exe/fetch.php?w=600&tok=eabde4&media=products:w6100:w6100_evb:w6100-evb_callout.png" />
+  <img src="https://wizwiki.net/wiki/lib/exe/fetch.php?w=600&tok=eabde4&media=products:w6100:w6100_evb:w6100-evb_callout.png" />
 </p>
 
 ## Software Environment
@@ -39,7 +39,7 @@ In case of used to TrueSTUDIO, It is the same as HTTP Server example.
   - Program Run Serial display <br>
 
   <p align="center">
-    <img width="60%" src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/UART-Hercules.jpg" />
+    <img src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/UART-Hercules.jpg" />
   </p>
 
   - There are 4 sockets available for connection.
@@ -52,36 +52,36 @@ In case of used to TrueSTUDIO, It is the same as HTTP Server example.
   - Run ScriptCommunicator and set sockets for IPv4 connection. and connect.
 
   <p align="center">
-    <img width="60%" src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv4-Settings.jpg" />
+    <img src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv4-Settings.jpg" />
   </p>
 
   - After connected, send a message to the W6100EVB. Then the W6100EVB reply with message you've sent.
 
   <p align="center">
-    <img width="60%" src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv4-Send.jpg" />
+    <img src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv4-Send.jpg" />
   </p>
 
   - Run ScriptCommunicator and set sockets for IPv6 connection. and connect.
 
   <p align="center">
-    <img width="60%" src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv6-Settings.jpg" />
+    <img src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv6-Settings.jpg" />
   </p>
 
   - After connected, send a message to the W6100EVB. Then the W6100EVB reply with message you've sent.
 
   <p align="center">
-    <img width="60%" src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv6-Send.jpg" />
+    <img src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/TCPclient-IPv6-Send.jpg" />
   </p>
 
   ## Code review
   * main.c code flow <br>
   <p align="center">
-    <img width="35%" src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Dia/W6100EVB-Loopback.png" />
+    <img src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Dia/W6100EVB-Loopback.png" />
   </p>
 
    ## Test packet capture file
    <p align="center">
-   <img width="100%" src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/W6100EVB-Loopback-DualIP.jpg" />
+   <img src="https://github.com/WIZnet-ioLibrary/W6100EVB-Loopback/wiki/Jpg/W6100EVB-Loopback-DualIP.jpg" />
     </p>
 
     
